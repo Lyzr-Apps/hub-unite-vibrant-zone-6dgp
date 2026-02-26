@@ -1,0 +1,59 @@
+{
+  "agents": [
+    {
+      "node_id": "task_agent",
+      "agent_id": "69a07f8a37338bab9db7e02a",
+      "name": "Task & Assignment Agent",
+      "description": "Assists managers in drafting task descriptions, suggesting optimal assignees based on provided workload context, breaking projects into subtasks, and setting priorities",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.5,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "has_tools": true,
+      "tools": ["SLACK_CHAT_POST_MESSAGE", "SLACK_LIST_ALL_CHANNELS", "SLACK_FIND_USERS"],
+      "tool_source": "composio",
+      "tool_name": "slack",
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    {
+      "node_id": "review_agent",
+      "agent_id": "69a07f6645e0c19ad0f5a48f",
+      "name": "Work Review Agent",
+      "description": "Analyzes submitted work deliverables, provides structured quality feedback with strengths/improvements, and suggests a performance score for manager consideration",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.4,
+      "top_p": 1,
+      "agent_type": "json",
+      "has_tools": false,
+      "tools": [],
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    },
+    {
+      "node_id": "comm_agent",
+      "agent_id": "69a07f8a20f2d8662ce27ad0",
+      "name": "Team Communication Agent",
+      "description": "Helps users compose internal messages, summarize lengthy chat threads, draft team announcements, and compose professional internal communications",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "temperature": 0.6,
+      "top_p": 0.95,
+      "agent_type": "json",
+      "has_tools": true,
+      "tools": ["GMAIL_SEND_EMAIL"],
+      "tool_source": "composio",
+      "tool_name": "gmail",
+      "has_knowledge_base": false,
+      "has_image_output": false,
+      "has_voice": false,
+      "has_file_output": false
+    }
+  ]
+}

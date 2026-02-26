@@ -1,0 +1,36 @@
+{
+  "agent_name": "Team Communication Agent",
+  "agent_id": "69a07f8a20f2d8662ce27ad0",
+  "description": "Helps users compose internal messages, summarize lengthy chat threads, draft team announcements, and compose professional internal communications",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message_type": "string",
+    "subject": "string",
+    "body": "string",
+    "tone": "string",
+    "suggested_recipients": "string",
+    "key_points": [
+      "string"
+    ],
+    "action_items": [
+      "string"
+    ],
+    "send_ready": "string"
+  },
+  "example_response": {
+    "message_type": "sample string",
+    "subject": "sample string",
+    "body": "sample string",
+    "tone": "sample string",
+    "suggested_recipients": "sample string",
+    "key_points": [
+      "sample string"
+    ],
+    "action_items": [
+      "sample string"
+    ],
+    "send_ready": "sample string"
+  }
+}

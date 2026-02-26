@@ -1,0 +1,22 @@
+{
+  "agent_name": "Work Review Agent",
+  "agent_id": "69a07f6645e0c19ad0f5a48f",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "overall_score": "string",
+    "recommendation": "string",
+    "summary": "string",
+    "strengths": ["string"],
+    "improvements": [
+      {
+        "area": "string",
+        "suggestion": "string"
+      }
+    ],
+    "completeness_assessment": "string",
+    "quality_notes": "string",
+    "feedback_for_submitter": "string"
+  }
+}

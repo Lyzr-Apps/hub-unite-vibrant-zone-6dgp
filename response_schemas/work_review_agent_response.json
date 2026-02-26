@@ -1,0 +1,42 @@
+{
+  "agent_name": "Work Review Agent",
+  "agent_id": "69a07f6645e0c19ad0f5a48f",
+  "description": "Analyzes submitted work deliverables, provides structured quality feedback with strengths/improvements, and suggests a performance score for manager consideration",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "overall_score": "string",
+    "recommendation": "string",
+    "summary": "string",
+    "strengths": [
+      "string"
+    ],
+    "improvements": [
+      {
+        "area": "string",
+        "suggestion": "string"
+      }
+    ],
+    "completeness_assessment": "string",
+    "quality_notes": "string",
+    "feedback_for_submitter": "string"
+  },
+  "example_response": {
+    "overall_score": "sample string",
+    "recommendation": "sample string",
+    "summary": "sample string",
+    "strengths": [
+      "sample string"
+    ],
+    "improvements": [
+      {
+        "area": "sample string",
+        "suggestion": "sample string"
+      }
+    ],
+    "completeness_assessment": "sample string",
+    "quality_notes": "sample string",
+    "feedback_for_submitter": "sample string"
+  }
+}

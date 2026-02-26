@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Action",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "task_agent",
+      "type": "Agent",
+      "label": "Task & Assignment Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "review_agent",
+      "type": "Agent",
+      "label": "Work Review Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "comm_agent",
+      "type": "Agent",
+      "label": "Team Communication Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "task_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "review_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "comm_agent"
+    }
+  ]
+}

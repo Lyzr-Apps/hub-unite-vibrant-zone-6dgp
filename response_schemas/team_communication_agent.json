@@ -1,0 +1,17 @@
+{
+  "agent_name": "Team Communication Agent",
+  "agent_id": "69a07f8a20f2d8662ce27ad0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "message_type": "string",
+    "subject": "string",
+    "body": "string",
+    "tone": "string",
+    "suggested_recipients": "string",
+    "key_points": ["string"],
+    "action_items": ["string"],
+    "send_ready": "string"
+  }
+}
